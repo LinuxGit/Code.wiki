@@ -7,7 +7,9 @@
 [How to integrate Semantic UI Rails with Rails App](http://rubyinrails.com/2014/03/08/how-to-integrate-semantic-ui-rails-with-rails-application/)
 
 ### Bootstrap
-* bootswatch
+[bootstrap-sass](https://github.com/twbs/bootstrap-sass)
+
+**bootswatch**
 
 [bootswatch 官网](http://bootswatch.com)
 
@@ -15,6 +17,5 @@
 
 [bootswatch-rails sass](https://github.com/maxim/bootswatch-rails)
 
-[bootstrap-sass](https://github.com/twbs/bootstrap-sass)
 
 ***
