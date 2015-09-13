@@ -11,6 +11,10 @@
 
 [bootswatch 官网](http://bootswatch.com)
 
-[twitter-bootswatch-rails](https://github.com/scottvrosenthal/twitter-bootswatch-rails)
+[twitter-bootswatch-rails less](https://github.com/scottvrosenthal/twitter-bootswatch-rails)
+
+[bootswatch-rails sass](https://github.com/maxim/bootswatch-rails)
+
+[bootstrap-sass](https://github.com/twbs/bootstrap-sass)
 
 ***
